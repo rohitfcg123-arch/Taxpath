@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://rohitfcg123-arch.github.io/Taxpath/sitemap.xml\n
